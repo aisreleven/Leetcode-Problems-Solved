@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/aisreleven/Leetcode-Problems-Solved/tree/master/0002-add-two-numbers) |
+| [0707-design-linked-list](https://github.com/aisreleven/Leetcode-Problems-Solved/tree/master/0707-design-linked-list) |
 ## Math
 |  |
 | ------- |
@@ -83,4 +84,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/aisreleven/Leetcode-Problems-Solved/tree/master/0125-valid-palindrome) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/aisreleven/Leetcode-Problems-Solved/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
